@@ -1,0 +1,121 @@
+version: '3.9'
+
+# Development docker-compose: mounts source for live reload and hot reloading
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: system_health_postgres
+    restart: unless-stopped
+    env_file:
+      - backend/.env
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $POSTGRES_USER -d $POSTGRES_DB"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: system_health_redis
+    restart: unless-stopped
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  
+  frontend:
+    image: oven/bun:1
+    container_name: system_health_frontend
+    env_file:
+      - frontend/.env
+    environment:
+      - NODE_ENV=development
+    working_dir: /app/frontend
+    command: sh -c "bun install && bunx --bun vite --host 0.0.0.0"
+    volumes:
+      - ./frontend:/app/frontend
+      - frontend_bun_cache:/root/.bun
+    ports:
+      - "3000:3000"
+    depends_on:
+      backend:
+        condition: service_started
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: system_health_backend
+    command: sh -c "uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --reload"
+    env_file:
+      - backend/.env
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYTHONPATH: "/app"
+    volumes:
+      - ./backend:/app/backend
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8000/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  celery_worker:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: system_health_celery_worker
+    env_file:
+      - backend/.env
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYTHONPATH: "/app"
+    command: sh -c "celery -A celery_worker.celery_app worker --loglevel=info"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      backend:
+        condition: service_started
+    volumes:
+      - ./backend:/app/backend
+
+  celery_beat:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: system_health_celery_beat
+    env_file:
+      - backend/.env
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYTHONPATH: "/app"
+    command: sh -c "celery -A celery_worker.celery_app beat --loglevel=info"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      backend:
+        condition: service_started
+    volumes:
+      - ./backend:/app/backend
+
+volumes:
+  postgres_data:
+  frontend_bun_cache:

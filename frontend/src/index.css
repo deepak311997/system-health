@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100;
+}
+
+/* Theme-aware, nicer scrollbars */
+html { 
+  --scroll-thumb: #cbd5e1; /* slate-300 */
+  --scroll-thumb-hover: #94a3b8; /* slate-400 */
+  --scroll-track: transparent;
+  color-scheme: light;
+}
+html.dark {
+  --scroll-thumb: #475569; /* slate-600 */
+  --scroll-thumb-hover: #64748b; /* slate-500 */
+  --scroll-track: transparent;
+  color-scheme: dark;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+
+/* WebKit */
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+*::-webkit-scrollbar-thumb {
+  background-color: var(--scroll-thumb);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scroll-thumb-hover);
+}

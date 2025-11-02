@@ -1,0 +1,294 @@
+Production,Ccure 900,Server 1,166.253.39.7
+Production,Ccure 900,Server 2,166.211.128.113
+Production,Ccure 900,Server 3,30.172.19.10
+Production,Ccure 900,Server 4,30.204.57.15
+Production,Ccure 900,Server 5,30.204.67.11
+Production,Ccure 900,Server 6,33.0.3.62
+Production,Ccure 900,Server 7,33.0.3.63
+Production,Ccure 900,Server 8,33.0.3.64
+Production,Ccure 900,Server 9,33.0.3.65
+Production,Ccure 900,Server 10,33.0.3.40
+Production,Ccure 900,Server 11,10.60.32.242
+Production,Ccure 900,Server 12,30.152.75.11
+Production,Ccure 900,Server 13,30.152.179.6
+Production,Ccure 900,Server 14,30.152.171.20
+Production,Ccure 900,Server 15,30.152.187.12
+Production,Ccure 900,Server 16,30.190.5.16
+Production,Ccure 900,Server 17,30.208.20.15
+Production,Ccure 900,Server 18,30.208.20.16
+Production,MaxPro,Server 19,30.208.20.17
+Production,MaxPro,Server 20,30.212.91.11
+Production,MaxPro,Server 21,30.212.107.17
+Production,MaxPro,Server 22,30.154.221.19
+Production,MaxPro,Server 23,30.212.35.12
+Production,MaxPro,Server 24,30.212.11.21
+Production,MaxPro,Server 25,30.212.3.17
+Production,MaxPro,Server 26,30.72.70.26
+Production,MaxPro,Server 27,30.72.70.23
+Production,MaxPro,Server 28,30.72.70.28
+Production,MaxPro,Server 29,30.74.43.11
+Production,MaxPro,Server 30,166.253.60.155
+Production,MaxPro,Server 31,166.140.204.80
+Production,MaxPro,Server 32,30.64.50.25
+Production,MaxPro,Server 33,161.125.238.33
+Production,MaxPro,Server 34,30.92.3.21
+Production,MaxPro,Server 35,30.92.44.12
+Production,MaxPro,Server 36,30.92.51.21
+Production,MaxPro,Server 37,30.92.57.15
+Production,MaxPro,Server 38,33.241.64.50
+Production,MaxPro,Server 39,30.194.5.39
+Production,MaxPro,Server 40,30.194.4.212
+Production,MaxPro,Server 41,30.194.6.211
+Production,MaxPro,Server 42,30.194.3.15
+Production,Imag,Server 43,30.194.3.18
+Production,Imag,Server 44,30.192.43.20
+Production,Imag,Server 45,30.192.83.15
+Production,Imag,Server 46,166.253.67.67
+Production,Imag,Server 47,166.253.60.115
+Production,Imag,Server 48,166.164.162.39
+Production,Imag,Server 49,166.253.105.45
+Production,Imag,Server 50,166.253.61.148
+Production,Imag,Server 51,166.253.181.113
+Production,Imag,Server 52,166.164.235.237
+Production,Imag,Server 53,166.164.235.237
+Production,Imag,Server 54,166.164.235.237
+Production,Imag,Server 55,63.208.200.250
+Production,Imag,Server 56,63.208.200.250
+Production,Imag,Server 57,63.208.200.250
+Production,Imag,Server 58,63.208.200.250
+Production,Imag,Server 59,63.208.200.250
+Production,Imag,Server 60,63.208.200.250
+Production,Imag,Server 61,161.125.165.11
+Production,Imag,Server 62,63.208.200.250
+Production,Imag,Server 63,33.242.8.131
+Production,Imag,Server 64,63.208.200.250
+Production,Imag,Server 65,30.192.65.17
+Production,Imag,Server 66,30.42.67.18
+Production,Imag,Server 67,30.42.137.47
+Production,Imag,Server 68,30.42.137.48
+Production,Imag,Server 69,30.42.196.85
+Production,Imag,Server 70,30.42.196.86
+Production,Lobby Works,Server 71,30.42.196.87
+Production,Lobby Works,Server 72,30.42.196.88
+Production,Lobby Works,Server 73,30.42.196.89
+Production,Lobby Works,Server 74,30.42.196.90
+Production,Lobby Works,Server 75,30.42.196.91
+Production,Lobby Works,Server 76,30.44.4.85
+Production,Lobby Works,Server 77,30.44.4.86
+Production,Lobby Works,Server 78,30.44.4.87
+Production,Lobby Works,Server 79,30.44.4.88
+Production,Lobby Works,Server 80,30.44.4.18
+Production,Lobby Works,Server 81,30.44.4.135
+Production,Lobby Works,Server 82,30.40.11.12
+Production,Lobby Works,Server 83,30.40.3.11
+Production,Lobby Works,Server 84,30.42.83.16
+Production,Lobby Works,Server 85,166.253.86.74
+Production,Lobby Works,Server 86,166.148.123.62
+Production,Lobby Works,Server 87,166.253.67.68
+Production,Lobby Works,Server 88,166.144.87.20
+Production,Lobby Works,Server 89,30.12.3.12
+Production,Video Command System,Server 90,216.190.97.105
+Production,Video Command System,Server 91,216.190.97.108
+Production,Video Command System,Server 92,22.167.16.43
+Production,Video Command System,Server 93,22.167.16.27
+Production,Video Command System,Server 94,22.167.16.11
+Production,Video Command System,Server 95,161.125.232.111
+Production,Video Command System,Server 96,30.28.30.21
+Production,Video Command System,Server 97,30.37.214.11
+Production,Video Command System,Server 98,30.37.214.12
+Production,Video Command System,Server 99,30.37.214.13
+Production,Video Command System,Server 100,30.37.214.14
+Production,Milestone,Server 101,30.37.214.15
+Production,Milestone,Server 102,30.37.214.16
+Production,Milestone,Server 103,30.37.214.35
+Production,Milestone,Server 104,30.34.19.15
+Production,Milestone,Server 105,166.253.72.36
+Production,Milestone,Server 106,33.192.67.13
+Production,Milestone,Server 107,30.104.19.18
+Production,Milestone,Server 108,30.6.3.11
+Production,Milestone,Server 109,30.6.19.12
+Production,Milestone,Server 110,30.156.19.16
+Production,Milestone,Server 111,166.164.162.26
+Production,Milestone,Server 112,166.164.172.37
+Production,Milestone,Server 113,166.164.172.37
+Production,Milestone,Server 114,166.164.172.37
+Production,Milestone,Server 115,166.154.223.100
+Production,Milestone,Server 116,161.125.234.3
+Production,Milestone,Server 117,30.68.51.15
+Production,Milestone,Server 118,30.68.59.15
+Production,Milestone,Server 119,10.14.102.15
+Production,Milestone,Server 120,30.80.201.12
+Production,Milestone,Server 121,30.24.14.29
+Production,Milestone,Server 122,30.62.19.100
+Production,Milestone,Server 123,30.62.33.13
+Production,Milestone,Server 124,30.146.203.12
+Production,Milestone,Server 125,30.146.227.12
+Production,Milestone,Server 126,166.144.197.95
+Production,Syclla,Server 127,166.253.86.54
+Production,Syclla,Server 128,166.253.67.74
+Production,Syclla,Server 129,30.144.5.23
+Production,Syclla,Server 130,30.144.5.31
+Production,Syclla,Server 131,30.144.5.32
+Production,Syclla,Server 132,30.144.5.33
+Production,Syclla,Server 133,30.144.5.34
+Production,Syclla,Server 134,30.144.5.35
+Production,Syclla,Server 135,30.184.35.12
+Production,Syclla,Server 136,30.184.161.15
+Production,Syclla,Server 137,30.184.19.11
+Production,Syclla,Server 138,30.184.99.11
+Production,Syclla,Server 139,30.48.3.11
+Production,Syclla,Server 140,10.13.102.13
+Production,Syclla,Server 141,30.176.43.221
+Production,Syclla,Server 142,30.178.249.12
+Production,Syclla,Server 143,30.76.18.201
+Production,Syclla,Server 144,30.76.67.15
+Production,Syclla,Server 145,30.76.217.15
+Production,Syclla,Server 146,30.76.209.15
+Production,Syclla,Server 147,30.180.5.20
+Production,Syclla,Server 148,10.65.102.14
+Production,Syclla,Server 149,10.59.102.16
+Production,Syclla,Server 150,10.63.102.17
+Production,Syclla,Server 151,30.178.195.20
+Production,Syclla,Server 152,10.75.102.14
+Production,Syclla,Server 153,30.178.212.20
+Production,Syclla,Server 154,30.178.171.12
+Production,Syclla,Server 155,30.180.179.11
+Production,Syclla,Server 156,30.178.187.9
+Production,Syclla,Server 157,30.178.203.20
+Production,Syclla,Server 158,30.176.227.254
+Production,Syclla,Server 159,30.176.4.15
+Production,Syclla,Server 160,30.176.4.23
+Production,Video Command System,Server 161,30.176.147.19
+Development,Video Command System,Server 162,30.176.131.10
+Development,Video Command System,Server 163,30.178.227.17
+Development,Video Command System,Server 164,30.176.243.15
+Development,Video Command System,Server 165,30.176.51.12
+Development,Video Command System,Server 166,30.176.51.15
+Development,Video Command System,Server 167,30.22.1.6
+Development,Video Command System,Server 168,30.22.73.97
+Development,Video Command System,Server 169,30.20.56.19
+Development,Video Command System,Server 170,30.18.67.11
+Development,Ccure 900,Server 171,30.18.67.12
+Development,Ccure 900,Server 172,30.16.3.12
+Development,Ccure 900,Server 173,30.20.99.11
+Development,Ccure 900,Server 174,166.140.204.93
+Development,Ccure 900,Server 175,30.20.67.15
+Development,Ccure 900,Server 176,161.125.25.33
+Development,Ccure 900,Server 177,161.125.87.33
+Development,Ccure 900,Server 178,33.4.67.11
+Development,Imag,Server 179,33.4.67.12
+Development,Imag,Server 180,33.4.67.13
+Development,Imag,Server 181,33.4.67.14
+Development,Imag,Server 182,33.4.67.15
+Development,Imag,Server 183,33.6.3.11
+Development,Imag,Server 184,33.6.3.12
+Development,Imag,Server 185,33.6.3.13
+Development,Imag,Server 186,33.6.3.23
+Development,Imag,Server 187,33.6.3.24
+Development,Imag,Server 188,33.4.195.11
+Development,Lobby Works,Server 189,33.4.195.12
+Development,Lobby Works,Server 190,33.4.195.15
+Development,Lobby Works,Server 191,33.4.195.16
+Development,Lobby Works,Server 192,33.4.195.17
+Development,Lobby Works,Server 193,33.4.195.18
+Development,Lobby Works,Server 194,33.4.195.19
+Development,Lobby Works,Server 195,33.6.67.40
+Development,MaxPro,Server 196,33.12.3.247
+Development,MaxPro,Server 197,30.27.252.49
+Development,MaxPro,Server 198,30.27.252.7
+Development,MaxPro,Server 199,30.27.253.209
+Development,MaxPro,Server 200,30.27.253.17
+Development,MaxPro,Server 201,30.27.253.49
+Development,MaxPro,Server 202,30.27.253.129
+Development,MaxPro,Server 203,30.27.253.193
+Development,Milestone,Server 204,30.27.253.161
+Development,Milestone,Server 205,30.27.253.145
+Development,Milestone,Server 206,30.27.252.209
+Development,Milestone,Server 207,30.27.252.17
+Development,Milestone,Server 208,30.27.252.65
+Development,Milestone,Server 209,30.27.252.193
+Development,Milestone,Server 210,30.27.254.1
+Development,Milestone,Server 211,30.27.252.81
+Development,Milestone,Server 212,30.27.254.113
+Development,Syclla,Server 213,30.27.252.33
+Development,Syclla,Server 214,173.243.82.247
+Development,Syclla,Server 215,30.27.252.113
+Development,Syclla,Server 216,30.186.3.11
+Development,Syclla,Server 217,33.4.131.14
+Development,Syclla,Server 218,33.4.131.15
+Development,Syclla,Server 219,33.4.131.11
+Development,Syclla,Server 220,33.4.131.12
+Development,Syclla,Server 221,33.4.131.13
+Development,Syclla,Server 222,33.4.131.16
+Development,Syclla,Server 223,33.4.131.17
+Development,Syclla,Server 224,33.2.3.16
+Development,Syclla,Server 225,33.2.3.17
+Development,Syclla,Server 226,33.2.3.18
+Development,Syclla,Server 227,33.2.3.19
+Development,Syclla,Server 228,33.2.3.50
+UAT,Video Command System,Server 229,33.2.3.51
+UAT,Video Command System,Server 230,33.2.3.52
+UAT,Video Command System,Server 231,33.2.3.53
+UAT,Video Command System,Server 232,33.2.67.14
+UAT,Video Command System,Server 233,33.2.67.15
+UAT,Video Command System,Server 234,33.2.67.71
+UAT,Video Command System,Server 235,33.2.67.70
+UAT,Video Command System,Server 236,33.2.67.74
+UAT,Video Command System,Server 237,33.2.67.78
+UAT,Video Command System,Server 238,33.2.131.220
+UAT,Ccure 900,Server 239,33.2.131.221
+UAT,Ccure 900,Server 240,33.2.131.222
+UAT,Ccure 900,Server 241,33.2.131.223
+UAT,Ccure 900,Server 242,10.11.102.12
+UAT,Ccure 900,Server 243,166.253.181.177
+UAT,Ccure 900,Server 244,166.140.64.164
+UAT,Ccure 900,Server 245,166.140.204.105
+UAT,Ccure 900,Server 246,166.140.204.189
+UAT,Imag,Server 247,10.10.102.13
+UAT,Imag,Server 248,30.100.128.13
+UAT,Imag,Server 249,30.100.107.12
+UAT,Imag,Server 250,30.100.179.10
+UAT,Imag,Server 251,30.100.203.14
+UAT,Imag,Server 252,30.100.211.11
+UAT,Imag,Server 253,166.253.61.107
+UAT,Imag,Server 254,166.164.225.3
+UAT,Imag,Server 255,166.253.67.105
+UAT,Imag,Server 256,166.164.34.99
+UAT,Lobby Works,Server 257,166.253.61.136
+UAT,Lobby Works,Server 258,166.149.79.251
+UAT,Lobby Works,Server 259,166.164.171.132
+UAT,Lobby Works,Server 260,166.253.140.36
+UAT,Lobby Works,Server 261,63.42.250.21
+UAT,Lobby Works,Server 262,166.140.204.45
+UAT,Lobby Works,Server 263,166.253.60.37
+UAT,MaxPro,Server 264,166.253.60.76
+UAT,MaxPro,Server 265,166.164.251.243
+UAT,MaxPro,Server 266,166.248.50.136
+UAT,MaxPro,Server 267,166.248.239.6
+UAT,MaxPro,Server 268,166.140.76.23
+UAT,MaxPro,Server 269,166.253.60.186
+UAT,MaxPro,Server 270,166.253.251.110
+UAT,MaxPro,Server 271,166.253.67.98
+UAT,Milestone,Server 272,10.101.102.15
+UAT,Milestone,Server 273,30.122.99.11
+UAT,Milestone,Server 274,10.103.102.93
+UAT,Milestone,Server 275,10.103.102.94
+UAT,Milestone,Server 276,10.103.102.95
+UAT,Milestone,Server 277,10.103.102.96
+UAT,Milestone,Server 278,30.122.130.28
+UAT,Milestone,Server 279,30.122.130.29
+UAT,Milestone,Server 280,30.122.130.30
+UAT,Syclla,Server 281,30.122.129.11
+UAT,Syclla,Server 282,30.120.2.35
+UAT,Syclla,Server 283,30.120.2.36
+UAT,Syclla,Server 284,30.120.2.37
+UAT,Syclla,Server 285,30.120.2.38
+UAT,Syclla,Server 286,30.120.2.39
+UAT,Syclla,Server 287,30.120.2.40
+UAT,Syclla,Server 288,161.125.124.11
+UAT,Syclla,Server 289,161.125.200.33
+UAT,Syclla,Server 290,30.122.28.53
+UAT,Syclla,Server 291,30.122.28.54
+UAT,Syclla,Server 292,10.48.102.13
+UAT,Syclla,Server 293,30.58.32.22
+UAT,Syclla,Server 294,30.122.203.11
